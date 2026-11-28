@@ -19,7 +19,7 @@
             "open_issues": 250,
             "owner": "beancount",
             "repo": "beancount",
-            "stars": 6211,
+            "stars": 6213,
             "topics": [
               "beancount"
             ]
@@ -2929,7 +2929,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-27T22:23:19.010Z",
+    "last_updated": "2026-11-28T21:26:15.432Z",
     "original_repository_info": {
       "archived": false,
       "description": "Awesome Beancount Resources",
