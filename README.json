@@ -16,10 +16,10 @@
             "language": "Python",
             "license": "GPL-2.0",
             "last_commit": "2026-08-23T20:17:45Z",
-            "open_issues": 250,
+            "open_issues": 251,
             "owner": "beancount",
             "repo": "beancount",
-            "stars": 6213,
+            "stars": 6217,
             "topics": [
               "beancount"
             ]
@@ -160,7 +160,7 @@
             "open_issues": 4,
             "owner": "SuperDaniel-cn",
             "repo": "BeanDesk",
-            "stars": 36,
+            "stars": 38,
             "topics": [
               "accounting",
               "beancount",
@@ -220,7 +220,7 @@
             "open_issues": 23,
             "owner": "pintofi",
             "repo": "beanbook",
-            "stars": 22,
+            "stars": 21,
             "topics": [
               "accounting",
               "android",
@@ -282,7 +282,7 @@
                 "open_issues": 25,
                 "owner": "deb-sig",
                 "repo": "double-entry-generator",
-                "stars": 738,
+                "stars": 739,
                 "topics": [
                   "alipay",
                   "alipay-records",
@@ -371,7 +371,7 @@
                     "open_issues": 25,
                     "owner": "deb-sig",
                     "repo": "double-entry-generator",
-                    "stars": 738,
+                    "stars": 739,
                     "topics": [
                       "alipay",
                       "alipay-records",
@@ -1220,7 +1220,7 @@
                 "language": "Go",
                 "license": "MIT",
                 "last_commit": "2026-11-25T12:08:51Z",
-                "open_issues": 6,
+                "open_issues": 7,
                 "owner": "open-banking-io",
                 "repo": "clients",
                 "stars": 27,
@@ -1385,7 +1385,7 @@
             "open_issues": 14,
             "owner": "polarmutex",
             "repo": "beancount-language-server",
-            "stars": 257,
+            "stars": 258,
             "topics": []
           },
           "first_seen": "2026-08-28T23:13:58.913Z"
@@ -1444,7 +1444,7 @@
             "id": 281706272,
             "language": "Rust",
             "license": "MIT",
-            "last_commit": "2026-11-22T08:22:54Z",
+            "last_commit": "2026-11-29T08:22:50Z",
             "open_issues": 8,
             "owner": "polarmutex",
             "repo": "tree-sitter-beancount",
@@ -2042,7 +2042,7 @@
                 "open_issues": 3,
                 "owner": "andreasgerstmayr",
                 "repo": "fava-dashboards",
-                "stars": 424,
+                "stars": 425,
                 "topics": [
                   "beancount",
                   "charts",
@@ -2253,7 +2253,7 @@
                 "language": "TypeScript",
                 "license": "GPL-2.0",
                 "last_commit": "2026-06-01T13:47:12Z",
-                "open_issues": 0,
+                "open_issues": 1,
                 "owner": "Evernight",
                 "repo": "beantab",
                 "stars": 8,
@@ -2340,7 +2340,7 @@
             "open_issues": 25,
             "owner": "deb-sig",
             "repo": "double-entry-generator",
-            "stars": 738,
+            "stars": 739,
             "topics": [
               "alipay",
               "alipay-records",
@@ -2559,7 +2559,7 @@
             "id": 567492685,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-11-27T13:01:07Z",
+            "last_commit": "2026-11-29T16:23:34Z",
             "open_issues": 3,
             "owner": "maread99",
             "repo": "beanahead",
@@ -2929,7 +2929,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T21:26:15.432Z",
+    "last_updated": "2026-11-29T21:28:40.990Z",
     "original_repository_info": {
       "archived": false,
       "description": "Awesome Beancount Resources",
